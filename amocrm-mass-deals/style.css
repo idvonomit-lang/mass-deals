@@ -1,0 +1,71 @@
+.mass-deals {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #333;
+}
+
+.mass-deals__title {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.mass-deals__count {
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.mass-deals__contacts {
+  margin-bottom: 10px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.mass-deals__chip {
+  display: inline-block;
+  background: #e8f0f8;
+  border-radius: 4px;
+  padding: 2px 8px;
+  margin: 2px;
+  font-size: 12px;
+}
+
+.mass-deals__row {
+  display: block;
+}
+
+.mass-deals__field {
+  margin-bottom: 8px;
+}
+
+.mass-deals__field label {
+  display: block;
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 2px;
+}
+
+.mass-deals__field input,
+.mass-deals__field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 5px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.mass-deals__create {
+  width: 100%;
+  background: #4c8bf5;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.mass-deals__create:disabled {
+  background: #9db9f7;
+  cursor: default;
+}

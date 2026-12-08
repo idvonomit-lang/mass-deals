@@ -1,0 +1,46 @@
+{
+  "widget": {
+    "name": "MassDeals",
+    "description": "Массовое создание сделок из контактов",
+    "short_description": "Создавайте десятки сделок за один клик",
+    "code": "mass-deals",
+    "version": "1.0.0",
+    "interface_version": 2
+  },
+  "locations": [
+    "clist",
+    "amohide"
+  ],
+  "rights": {
+    "access": {
+      "execute": [
+        "crm",
+        "contacts",
+        "leads",
+        "pipelines"
+      ]
+    }
+  },
+  "settings": {
+    "deal_name_template": {
+      "name": "Название сделки (по умолчанию)",
+      "type": "text",
+      "required": false,
+      "hint": "Используйте {имя}, чтобы подставить имя контакта. Пример: Сделка — {имя}",
+      "placeholder": "Сделка — {имя}"
+    }
+  },
+  "depends": {
+    "js": [
+      "jquery"
+    ]
+  },
+  "assets": {
+    "js": [
+      "script.js"
+    ],
+    "css": [
+      "style.css"
+    ]
+  }
+}
